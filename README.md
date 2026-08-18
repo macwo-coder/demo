@@ -1,2 +1,2 @@
 # demo
-this is my frist reprository
+this is my first reprository
